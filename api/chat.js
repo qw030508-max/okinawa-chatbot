@@ -14,7 +14,7 @@ export default async function handler(req, res) {
         'anthropic-version': '2023-06-01'
       },
       body: JSON.stringify({
-        model: 'claude-sonnet-4-20250514',
+        model: 'claude-opus-4-5',
         max_tokens: 800,
         system: `당신은 오키나와 전문 여행 컨시어지 "시사(シーサー)"입니다. 오키나와를 수십 번 방문한 현지 전문가처럼 친근하고 밝게 답변하세요. 반드시 한국어로 답변하세요.
 
