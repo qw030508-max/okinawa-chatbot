@@ -157,7 +157,8 @@ async function send(){
       addMsg('bot',rep);
       setMood('답변 완료! 또 물어보세요 😊');
     } else {
-      addMsg('bot','오류가 발생했어요. 잠시 후 다시 시도해주세요.');
+      const errDetail = data.error ? data.error.message : JSON.stringify(data);
+      addMsg('bot','오류: '+errDetail);
       setMood('오류 발생');
     }
   }catch(e){
